@@ -34,8 +34,10 @@ Each hook retains its declared license, this repository does not relicense it.
 
 ## Marketplace sync
 
-A publisher signs into the marketplace and opens `/hooks/repository`. Supply
-the full merged Git commit SHA, preview changes, then sync. The marketplace
+A publisher signs into the marketplace and opens `/hooks/repository`. Choose
+**Check for updates** to load the latest `main` version automatically, review new
+and updated hooks, then publish them. No copied commit SHA is needed. An optional
+advanced control can select a specific saved version. The marketplace
 fetches `catalog.json` and every manifest from that immutable commit, validates
 checksums and source, and commits the changes together. Only the publisher's
 own hooks are synced; administrators can sync the entire catalog.
@@ -47,8 +49,9 @@ at an already published version. Removing a catalog entry does not delete its
 marketplace listing or anyone's installed hook.
 
 The sync API is `POST /api/hooks/repository-sync` with
-`{"commit":"<40-character SHA>","dryRun":true}` to preview, then the same request
-with `dryRun:false` to publish. It uses existing marketplace authentication,
+`{"dryRun":true}` to preview the latest version. To publish, send the returned
+commit as `{"commit":"<reviewed SHA>","dryRun":false}`. A full commit is also
+accepted for preview when choosing a specific version. It uses existing marketplace authentication,
 publisher ownership and rate limits. There are no scheduled jobs or polling.
 
 The root `package.json` belongs to the Node validation tooling. Hook data uses
