@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Widget state lasts for thi
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/7ac26280-65e2-487c-8423-cf73de277313) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Forbit-memory%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/7ac26280-65e2-487c-8423-cf73de277313) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F7ac26280-65e2-487c-8423-cf73de277313%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

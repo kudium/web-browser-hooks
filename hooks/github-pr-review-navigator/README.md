@@ -4,7 +4,7 @@ A searchable review map for GitHub pull requests: loaded files, folder paths, te
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/f837e01e-e524-4ac8-86d6-f78ee850a85c) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fgithub-pr-review-navigator%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/f837e01e-e524-4ac8-86d6-f78ee850a85c) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Ff837e01e-e524-4ac8-86d6-f78ee850a85c%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

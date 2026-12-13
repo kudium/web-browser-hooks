@@ -4,7 +4,7 @@ Automatic page reloads with a compact interval control, one full-width Start/Sto
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/a9b54803-2a06-447b-8b7f-9a7d59443948) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fsession-keeper%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/a9b54803-2a06-447b-8b7f-9a7d59443948) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fa9b54803-2a06-447b-8b7f-9a7d59443948%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

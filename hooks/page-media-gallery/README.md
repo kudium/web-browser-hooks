@@ -4,7 +4,7 @@ Browse page images, video and audio sources in a compact sidebar gallery. Filter
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/51e0f62e-77d2-43c6-8d30-c423f595641c) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fpage-media-gallery%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/51e0f62e-77d2-43c6-8d30-c423f595641c) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F51e0f62e-77d2-43c6-8d30-c423f595641c%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

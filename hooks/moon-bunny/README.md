@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Widget state lasts for thi
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/bac996e0-763e-449a-bcde-0238ca2b3d78) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fmoon-bunny%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/bac996e0-763e-449a-bcde-0238ca2b3d78) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fbac996e0-763e-449a-bcde-0238ca2b3d78%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

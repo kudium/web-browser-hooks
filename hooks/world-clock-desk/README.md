@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Widget state lasts for thi
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/4e715df7-61a3-4094-ac53-12c5c54e6235) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fworld-clock-desk%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/4e715df7-61a3-4094-ac53-12c5c54e6235) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F4e715df7-61a3-4094-ac53-12c5c54e6235%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Widget state lasts for thi
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/fb8cd365-9cc4-4865-bbc7-7532105a83af) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fember-fox%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/fb8cd365-9cc4-4865-bbc7-7532105a83af) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Ffb8cd365-9cc4-4865-bbc7-7532105a83af%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

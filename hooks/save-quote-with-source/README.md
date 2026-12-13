@@ -4,7 +4,7 @@ Select text, right-click and choose Save quote with source. Saves the quote, pag
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/78ef8bc3-8ad1-491e-ad38-e03e1062ed4c) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fsave-quote-with-source%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/78ef8bc3-8ad1-491e-ad38-e03e1062ed4c) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F78ef8bc3-8ad1-491e-ad38-e03e1062ed4c%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

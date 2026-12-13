@@ -4,7 +4,7 @@ On a product page, right-click and choose Save to shopping shortlist. Enter the 
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/8cab7d96-d6b9-47fb-a0c1-dee72a1c413e) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fshopping-shortlist%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/8cab7d96-d6b9-47fb-a0c1-dee72a1c413e) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F8cab7d96-d6b9-47fb-a0c1-dee72a1c413e%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

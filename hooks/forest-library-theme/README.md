@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Re
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/b37801e2-ddbf-48ed-91f1-1fc601595a3a) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fforest-library-theme%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/b37801e2-ddbf-48ed-91f1-1fc601595a3a) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fb37801e2-ddbf-48ed-91f1-1fc601595a3a%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

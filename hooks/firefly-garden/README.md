@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Re
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/da0913d0-e72d-4c55-9430-1caa8ab35552) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Ffirefly-garden%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/da0913d0-e72d-4c55-9430-1caa8ab35552) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fda0913d0-e72d-4c55-9430-1caa8ab35552%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

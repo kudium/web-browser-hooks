@@ -12,7 +12,7 @@ The initial import preserves all existing listing IDs, authors and versions.
 ## Install
 
 Open a hook's marketplace listing and choose Install, or use its README Install
-link. Kudium accepts public HTTPS JSON packages and GitHub file links. It previews
+link. These install links use the marketplace package endpoint and work with current stable. Direct GitHub file links and Raw URLs require a browser build containing the new GitHub source adapter. Kudium previews
 the source before installation and asks where the hook should run. GitHub source
 is not a marketplace verification or an execution permission. Install a commit
 URL for reproducibility; a `main` URL can receive reviewed updates later.

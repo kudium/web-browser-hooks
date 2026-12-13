@@ -4,7 +4,7 @@ Watch intentionally: hide the Home recommendation feed, watch-page recommendatio
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/ebae2914-f663-4291-8e2d-373360e2cf03) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fyoutube-focus%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/ebae2914-f663-4291-8e2d-373360e2cf03) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Febae2914-f663-4291-8e2d-373360e2cf03%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

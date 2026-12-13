@@ -4,7 +4,7 @@ Select text and choose Translate selection from the right-click menu. Enter a ta
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/c677df49-31aa-4ff6-8349-ecd29600fa3d) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Ftranslate-selection%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/c677df49-31aa-4ff6-8349-ecd29600fa3d) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fc677df49-31aa-4ff6-8349-ecd29600fa3d%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

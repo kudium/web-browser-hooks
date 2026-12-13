@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Re
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/dd2d28cd-e11a-4304-87b9-d89a0c2b9c48) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Faurora-workspace-theme%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/dd2d28cd-e11a-4304-87b9-d89a0c2b9c48) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fdd2d28cd-e11a-4304-87b9-d89a0c2b9c48%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

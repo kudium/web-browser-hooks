@@ -4,7 +4,7 @@ Optional form actions for Kudium Browser: generate and fill a password, save a f
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/26a9db17-5db8-40de-be6a-9c6a356a2904) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fform-tools%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/26a9db17-5db8-40de-be6a-9c6a356a2904) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F26a9db17-5db8-40de-be6a-9c6a356a2904%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Re
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/e4dad683-81ef-4aa6-aa51-43043ecacd30) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fmatrix-rain%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/e4dad683-81ef-4aa6-aa51-43043ecacd30) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fe4dad683-81ef-4aa6-aa51-43043ecacd30%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

@@ -4,6 +4,6 @@ Adds a small speed panel when visible HTML videos are present: choose a video, a
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/13b67c00-6d39-4e2f-ab17-e8e938049d25) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fvideo-speed-controls%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/13b67c00-6d39-4e2f-ab17-e8e938049d25) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F13b67c00-6d39-4e2f-ab17-e8e938049d25%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

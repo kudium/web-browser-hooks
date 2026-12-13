@@ -8,6 +8,6 @@ Local and sandboxed. Requires Kudium 1.0.30 or later. Widget state lasts for thi
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/6146c7d1-1d1b-4252-9932-28c1d2b58cd3) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fneon-snake%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/6146c7d1-1d1b-4252-9932-28c1d2b58cd3) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F6146c7d1-1d1b-4252-9932-28c1d2b58cd3%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)

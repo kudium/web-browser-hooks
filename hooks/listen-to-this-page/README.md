@@ -4,7 +4,7 @@ Listen to articles and selected passages with free, installed Mac voices. A pane
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/9594f984-2792-4e3e-ab02-489943094819) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Flisten-to-this-page%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/9594f984-2792-4e3e-ab02-489943094819) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F9594f984-2792-4e3e-ab02-489943094819%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

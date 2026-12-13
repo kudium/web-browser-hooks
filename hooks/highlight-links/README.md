@@ -4,7 +4,7 @@ Make webpage links easier to spot with blue text and a clear underline. Works ac
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/49d6f426-de03-4d0d-b92a-a52826e78d26) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fhighlight-links%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/49d6f426-de03-4d0d-b92a-a52826e78d26) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F49d6f426-de03-4d0d-b92a-a52826e78d26%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

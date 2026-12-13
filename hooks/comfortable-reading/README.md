@@ -4,7 +4,7 @@ Enlarge article and main paragraph text with more line spacing. Useful for long 
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/a5bc25fa-650a-471e-8f16-4863dd00b32a) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fcomfortable-reading%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/a5bc25fa-650a-471e-8f16-4863dd00b32a) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2Fa5bc25fa-650a-471e-8f16-4863dd00b32a%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

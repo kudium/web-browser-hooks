@@ -4,7 +4,7 @@ Reduce decorative animations, transitions and smooth scrolling. Some animated co
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/835276fc-965b-4ea5-8693-710dad1c1958) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Freduce-motion%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/835276fc-965b-4ea5-8693-710dad1c1958) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F835276fc-965b-4ea5-8693-710dad1c1958%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 

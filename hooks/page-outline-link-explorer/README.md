@@ -4,7 +4,7 @@ Explore long articles, documentation and research pages in a searchable sidebar.
 
 Publisher: @kudium. License: MIT.
 
-[Marketplace](https://browser.kudium.com/hooks/37473415-ec2d-4d6c-b3ae-66784c8728b8) · [Install](kudium://install-hook?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkudium%2Fweb-browser-hooks%2Fmain%2Fhooks%2Fpage-outline-link-explorer%2Fpackage.json)
+[Marketplace](https://browser.kudium.com/hooks/37473415-ec2d-4d6c-b3ae-66784c8728b8) · [Install](kudium://install-hook?url=https%3A%2F%2Fbrowser.kudium.com%2Fv1%2Fhooks%2F37473415-ec2d-4d6c-b3ae-66784c8728b8%2Fpackage)
 
 ![Screenshot 1](screenshots/1.webp)
 
