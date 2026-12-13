@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 1,
+  "version": 2,
+  "marketplaceId": "0fc6fef8-ade0-4432-8ecf-e6dd4ae95961",
+  "author": {
+    "name": "Kudium",
+    "username": "kudium",
+    "url": "https://browser.kudium.com/hooks?q=%40kudium"
+  },
+  "screenshots": [
+    "screenshots/1.webp"
+  ],
+  "hook": {
+    "name": "Jellyfish Lagoon",
+    "path": "/*",
+    "sites": [],
+    "license": "MIT",
+    "testUrl": "https://browser.kudium.com",
+    "lifecycle": {
+      "css": "",
+      "after": "// Enable on one tab in the chosen group. No network or app DOM access.\nif(!context.decorations?.add)throw new Error('This hook requires Kudium sidebar decorations support.');\nawait context.decorations.add({\n  \"id\": \"jellyfish-lagoon\",\n  \"target\": \"space\",\n  \"layer\": \"foreground\",\n  \"renderer\": \"canvas\",\n  \"size\": {\n    \"width\": 480,\n    \"height\": 960\n  },\n  \"surface\": {\n    \"type\": \"space\",\n    \"restoreOnHover\": true,\n    \"idleMs\": 6000\n  },\n  \"events\": [\n    \"resize\",\n    \"pointer\"\n  ],\n  \"script\": \"const canvas=scene.canvas,ctx=canvas.getContext('2d');let w=320,h=700;function viewport(){w=scene.viewport.width;h=scene.viewport.height;ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);}scene.on('resize',viewport);viewport();\\nconst jellies=Array.from({length:5},(_,i)=>({x:(i%3+.5)/3,y:i/5,s:18+i*3,p:i*2}));function frame(t){const time=t/1000;ctx.clearRect(0,0,w,h);const bg=ctx.createLinearGradient(0,0,w,h);bg.addColorStop(0,'#0b3447');bg.addColorStop(1,'#051323');ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);for(let i=0;i<3;i++){ctx.fillStyle='#b7eff006';ctx.beginPath();ctx.moveTo(w*(i*.4-.1),0);ctx.lineTo(w*(i*.4+.2),0);ctx.lineTo(w*(i*.4+.5),h);ctx.closePath();ctx.fill();}for(let i=0;i<45;i++){const x=(Math.sin(i*74.2)*.5+.5)*w,y=(i*41-time*9)%h;ctx.fillStyle='#b9f4f433';ctx.beginPath();ctx.arc(x,y<0?y+h:y,1+i%2*.4,0,7);ctx.fill();}for(const j of jellies){const x=j.x*w+Math.sin(time*.28+j.p)*18,y=(j.y*h-time*7+h*3)%(h+100)-30,s=j.s*(.9+Math.sin(time*1.5+j.p)*.08);ctx.save();ctx.translate(x,y);const bell=ctx.createRadialGradient(0,-s*.3,2,0,0,s);bell.addColorStop(0,'#e9bfffbb');bell.addColorStop(1,'#79d9f52a');ctx.fillStyle=bell;ctx.strokeStyle='#b3edff88';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(-s,0);ctx.bezierCurveTo(-s,-s*1.3,s,-s*1.3,s,0);ctx.quadraticCurveTo(0,s*.35,-s,0);ctx.fill();ctx.stroke();for(let k=0;k<7;k++){ctx.beginPath();const px=(k-3)*s*.23;ctx.moveTo(px,0);ctx.bezierCurveTo(px+Math.sin(time*1.6+k+j.p)*13,s*.8,px-Math.sin(time+k)*16,s*1.5,px+Math.sin(time*1.3+k)*9,s*(1.8+k%3*.2));ctx.strokeStyle=k%2?'#d9b8ff66':'#9ae9f077';ctx.stroke();}ctx.restore();}requestAnimationFrame(frame);}requestAnimationFrame(frame);\"\n});",
+      "before": ""
+    },
+    "description": "A softly animated deep-sea aquarium with translucent jellyfish, drifting plankton, waving tentacles and shafts of blue light.\n\nEnable in your chosen group. Use the sidebar header controls to return to tabs. Animated scenery restores tabs on hover.\n\nLocal and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Reset hook appearance and decorations to restore the default.",
+    "applicability": "general",
+    "schemaVersion": 1,
+    "minimumBrowserVersion": "1.0.30"
+  }
+}

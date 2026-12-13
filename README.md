@@ -4,9 +4,10 @@ Open-source hooks for [Kudium Browser](https://browser.kudium.com/hooks).
 The marketplace remains available for browsing and normal web publishing. This
 repository adds contributions, reviewable changes and version control.
 
-Each `hooks/<slug>/` contains the installable `package.json`, README, screenshots,
-public marketplace identity and approved historical versions. `catalog.json`
-maps packages to existing listings and includes their version and SHA-256.
+Each `hooks/<slug>/` contains one installable `manifest.json`, README, screenshots,
+and approved historical versions. The manifest includes hook source, author,
+version, marketplace ID and screenshot paths. `catalog.json` is a small index
+of slugs, manifest paths and SHA-256 checksums.
 The initial import preserves all existing listing IDs, authors and versions.
 
 ## Install
@@ -19,14 +20,14 @@ URL for reproducibility; a `main` URL can receive reviewed updates later.
 
 ## Contribute
 
-1. Fork the repository and edit a hook's `package.json`.
-2. Increment its catalog version for a changed package. Keep historical files
+1. Fork the repository and edit a hook's `manifest.json`.
+2. Increment its manifest version for changed source. Keep historical files
    and the marketplace ID unchanged.
 3. Update the README and real screenshots when behavior or appearance changes.
 4. Run `npm run catalog` and `npm test`. No dependencies are required.
 5. Open a pull request describing the change and browser verification.
 
-New hooks start at version 1 and omit `marketplaceId` until first publication.
+New manifests start at version 1 and omit `marketplaceId` until first publication.
 Use an existing publisher username with permission from that publisher.
 Do not commit secrets, private browsing data or local runtime permissions.
 Each hook retains its declared license, this repository does not relicense it.
@@ -35,7 +36,7 @@ Each hook retains its declared license, this repository does not relicense it.
 
 A publisher signs into the marketplace and opens `/hooks/repository`. Supply
 the full merged Git commit SHA, preview changes, then sync. The marketplace
-fetches `catalog.json` and every package from that immutable commit, validates
+fetches `catalog.json` and every manifest from that immutable commit, validates
 checksums and source, and commits the changes together. Only the publisher's
 own hooks are synced; administrators can sync the entire catalog.
 
@@ -49,6 +50,20 @@ The sync API is `POST /api/hooks/repository-sync` with
 `{"commit":"<40-character SHA>","dryRun":true}` to preview, then the same request
 with `dryRun:false` to publish. It uses existing marketplace authentication,
 publisher ownership and rate limits. There are no scheduled jobs or polling.
+
+The root `package.json` belongs to the Node validation tooling. Hook data uses
+`manifest.json` and has no Node dependency or package-manager meaning.
+
+Manifest example:
+
+```json
+{
+  "manifestVersion": 1,
+  "version": 1,
+  "author": { "name": "Kudium", "username": "kudium" },
+  "hook": { "schemaVersion": 1, "minimumBrowserVersion": "1.0.0", "name": "Example", "description": "Example hook", "license": "MIT", "applicability": "general", "sites": [], "path": "/*", "lifecycle": { "before": "", "after": "", "css": "p { line-height: 1.7 }" } }
+}
+```
 
 Screenshots in this repository preserve the public listing images. Existing
 marketplace screenshots are retained during source sync. Change marketplace

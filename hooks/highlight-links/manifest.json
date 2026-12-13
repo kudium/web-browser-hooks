@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 1,
+  "version": 3,
+  "marketplaceId": "49d6f426-de03-4d0d-b92a-a52826e78d26",
+  "author": {
+    "name": "Kudium",
+    "username": "kudium",
+    "url": "https://browser.kudium.com/hooks?q=%40kudium"
+  },
+  "screenshots": [
+    "screenshots/1.webp",
+    "screenshots/2.webp"
+  ],
+  "hook": {
+    "name": "Highlight links",
+    "path": "/*",
+    "sites": [],
+    "license": "MIT",
+    "testUrl": "https://example.com",
+    "lifecycle": {
+      "css": "a[href] { color: #007aff !important; text-decoration: underline !important; text-underline-offset: 3px !important; }",
+      "after": "",
+      "before": ""
+    },
+    "description": "Make webpage links easier to spot with blue text and a clear underline. Works across websites; disable it to restore the original appearance. Runs locally without sending page data anywhere.",
+    "applicability": "general",
+    "schemaVersion": 1,
+    "minimumBrowserVersion": "1.0.9"
+  }
+}

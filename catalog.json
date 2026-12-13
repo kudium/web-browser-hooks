@@ -3,251 +3,158 @@
   "hooks": [
     {
       "slug": "session-keeper",
-      "marketplaceId": "a9b54803-2a06-447b-8b7f-9a7d59443948",
-      "publisher": "kudium",
-      "version": 5,
-      "path": "hooks/session-keeper/package.json",
-      "sha256": "1a183df12ce8c4b6ee37ed1017bb957151c236cf2752f8e16ce9e4a618d18039"
+      "path": "hooks/session-keeper/manifest.json",
+      "sha256": "1b45250a0f77ce42d43619a65e46b684d8fece32fa068f07d4d120e6e43fbd16"
     },
     {
       "slug": "warm-paper-theme",
-      "marketplaceId": "7119b24d-7421-42ca-a89b-33a719d30a7f",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/warm-paper-theme/package.json",
-      "sha256": "341911193269f94c57abce1e0d32951dd9717aed0d5d18c4f136559e39cf076a"
+      "path": "hooks/warm-paper-theme/manifest.json",
+      "sha256": "249efac587ecb787d68159474b31b3c24d4d6f8bc0c2ec2bcfb5817e398afd4f"
     },
     {
       "slug": "aurora-workspace-theme",
-      "marketplaceId": "dd2d28cd-e11a-4304-87b9-d89a0c2b9c48",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/aurora-workspace-theme/package.json",
-      "sha256": "3dae9722af5bb9b28fd7c3e3e9c475841cf485a7ac12cacc1d3fa169aec954be"
+      "path": "hooks/aurora-workspace-theme/manifest.json",
+      "sha256": "644f7c2691eaf97e38c3e45753f792013556fde16c450584e5e03c7f629368ef"
     },
     {
       "slug": "forest-library-theme",
-      "marketplaceId": "b37801e2-ddbf-48ed-91f1-1fc601595a3a",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/forest-library-theme/package.json",
-      "sha256": "f6fc3182f1be32c9801f4ce64c022d47dcbef508690477a1e6f4185c1ba98a5d"
+      "path": "hooks/forest-library-theme/manifest.json",
+      "sha256": "ab59d8d00837f0c69e36e0ba9fd4ab4c803582212f183827c06297754800eb74"
     },
     {
       "slug": "cookie-cat-silent-sidebar-pet",
-      "marketplaceId": "a5c10f5c-aad3-4dc0-ab98-b1e8bf52618b",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/cookie-cat-silent-sidebar-pet/package.json",
-      "sha256": "22ca1ba9459c29cc9864660f16aa1effa2918cc558673d430fdb1e317e3c089e"
+      "path": "hooks/cookie-cat-silent-sidebar-pet/manifest.json",
+      "sha256": "ce653f2cb81a99826378c041b9e96601f30ee3cea14d4b422f22e0436f5e49b9"
     },
     {
       "slug": "orbital-observatory",
-      "marketplaceId": "d4fa6cbd-f9e7-4cf5-9d8d-5eeb2019fd7b",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/orbital-observatory/package.json",
-      "sha256": "baf2ce84a21da081189fa36e7999c1de1915b6461d880502f8549024d3e879cb"
+      "path": "hooks/orbital-observatory/manifest.json",
+      "sha256": "adbf96fadfde4cfc9b20ced1c5067eda70dd9912a0f3a4483d2730cf499a5d8c"
     },
     {
       "slug": "firefly-garden",
-      "marketplaceId": "da0913d0-e72d-4c55-9430-1caa8ab35552",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/firefly-garden/package.json",
-      "sha256": "d3a282f78e6877decea22b2674f12769789300e93c881d3b9539309808df344d"
+      "path": "hooks/firefly-garden/manifest.json",
+      "sha256": "ae550269f63533a6fae4ebf5b5ea4e58810758a212bb0133c0cedee6296ab5ee"
     },
     {
       "slug": "jellyfish-lagoon",
-      "marketplaceId": "0fc6fef8-ade0-4432-8ecf-e6dd4ae95961",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/jellyfish-lagoon/package.json",
-      "sha256": "833ae9d69d98be1949d2ef4b2fb086ed415f551e8171d110b332be961eeec1a3"
+      "path": "hooks/jellyfish-lagoon/manifest.json",
+      "sha256": "636f20b5f5154bdf43989899d755c7752ed6655ac6b8f288f0fe56bb4e820d31"
     },
     {
       "slug": "matrix-rain",
-      "marketplaceId": "e4dad683-81ef-4aa6-aa51-43043ecacd30",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/matrix-rain/package.json",
-      "sha256": "085971ecc21ba7c58a13b38efcceb4630f7bbc031a106cdfb68d75c73c3b81d6"
+      "path": "hooks/matrix-rain/manifest.json",
+      "sha256": "a983b5f8852a5e79e0ce6148ee36859f5cbd1499703dbe6c176382f57620b317"
     },
     {
       "slug": "ember-fox",
-      "marketplaceId": "fb8cd365-9cc4-4865-bbc7-7532105a83af",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/ember-fox/package.json",
-      "sha256": "372e4cb9dc861c1b14ef0f646e83f83d6d69e87a08a396d1ffc980d0a7380774"
+      "path": "hooks/ember-fox/manifest.json",
+      "sha256": "2277721d1f42444b3b9a5b6c0adc6cd5b4c2fe71c486b26ba2aeeb40ddb82c24"
     },
     {
       "slug": "moon-bunny",
-      "marketplaceId": "bac996e0-763e-449a-bcde-0238ca2b3d78",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/moon-bunny/package.json",
-      "sha256": "603af76433f8dc29f7d49ad16c976b1321d4d399544820702d84cbb24a1e7563"
+      "path": "hooks/moon-bunny/manifest.json",
+      "sha256": "52cf19d32e05af37439969fdbd14e91ab444bc229733ef3c9250d11009a3b429"
     },
     {
       "slug": "little-desk-scratchpad",
-      "marketplaceId": "21c240a2-92f9-4a68-b113-93cbe7f671f3",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/little-desk-scratchpad/package.json",
-      "sha256": "db671e18bfdea9a05ff1dc94872155a130dac5ca8c9708f24569fee1215a9f21"
+      "path": "hooks/little-desk-scratchpad/manifest.json",
+      "sha256": "297d465fd6dc857e5a362e758593c022c348000ef2eb09f57a4c35c50b918ad9"
     },
     {
       "slug": "focus-tea-timer",
-      "marketplaceId": "72af2c3a-6e1d-4e30-9593-29c42283d457",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/focus-tea-timer/package.json",
-      "sha256": "de66403fd93bdfff2af2f3d562dad66fb4276bb79199da9407c18b877d4eda64"
+      "path": "hooks/focus-tea-timer/manifest.json",
+      "sha256": "27b24426147abd61a0a0ef8bbe1ee1d084dde23019880f069ef9387c86ec9257"
     },
     {
       "slug": "neon-snake",
-      "marketplaceId": "6146c7d1-1d1b-4252-9932-28c1d2b58cd3",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/neon-snake/package.json",
-      "sha256": "31e6a0e4e3d2b7ad666bfdf0a994c95950dc98deb64cb42bbf549957fea9fcce"
+      "path": "hooks/neon-snake/manifest.json",
+      "sha256": "93fcaddb8f6178fd52a3018a5e39b01e2ed469f1b8b96af1bdfbd872be10f8af"
     },
     {
       "slug": "orbit-memory",
-      "marketplaceId": "7ac26280-65e2-487c-8423-cf73de277313",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/orbit-memory/package.json",
-      "sha256": "3ea473e776154366303da7967c6a5bec3983ea9f27b01d815e050c46fdfa386f"
+      "path": "hooks/orbit-memory/manifest.json",
+      "sha256": "f408a4cdaf6df02a37507a19e12136301e8ed7585a2e4246997ec7d36b3a0883"
     },
     {
       "slug": "world-clock-desk",
-      "marketplaceId": "4e715df7-61a3-4094-ac53-12c5c54e6235",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/world-clock-desk/package.json",
-      "sha256": "a61f5f9f1a8dda481c8e285308adcc3237db56837ee0df844f17488cd24fc224"
+      "path": "hooks/world-clock-desk/manifest.json",
+      "sha256": "b87bdcf60f02948a7a8a48e2e48b7d3765c59146e1d0a872d575cde6381e366d"
     },
     {
       "slug": "page-media-gallery",
-      "marketplaceId": "51e0f62e-77d2-43c6-8d30-c423f595641c",
-      "publisher": "kudium",
-      "version": 5,
-      "path": "hooks/page-media-gallery/package.json",
-      "sha256": "387e0f3f6adb79e0c42418ae9f8ff8733e8541eba1aeeb7a0c5b66c37f403fb7"
+      "path": "hooks/page-media-gallery/manifest.json",
+      "sha256": "415edf670a905c03b304ed2e3189bc007f944cef187e7ded475a78aab793e023"
     },
     {
       "slug": "page-outline-link-explorer",
-      "marketplaceId": "37473415-ec2d-4d6c-b3ae-66784c8728b8",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/page-outline-link-explorer/package.json",
-      "sha256": "632f791bc26567e1bd5ba7a76b8d12c020a01b294513319b6afeefaddd1863ca"
+      "path": "hooks/page-outline-link-explorer/manifest.json",
+      "sha256": "5841981d52a864065568bc4cfc397263d7e7509092c83925db8150ddf8f93e5b"
     },
     {
       "slug": "github-pr-review-navigator",
-      "marketplaceId": "f837e01e-e524-4ac8-86d6-f78ee850a85c",
-      "publisher": "kudium",
-      "version": 4,
-      "path": "hooks/github-pr-review-navigator/package.json",
-      "sha256": "a499f9e1709394d3afb0bd35e519a4f17ffc136fd48701b8cf8e468ca55ac06f"
+      "path": "hooks/github-pr-review-navigator/manifest.json",
+      "sha256": "caffbd2ac701bd80c5405fa7eaeb4f217deeca82e390f624b411a0eaa7f069bc"
     },
     {
       "slug": "listen-to-this-page",
-      "marketplaceId": "9594f984-2792-4e3e-ab02-489943094819",
-      "publisher": "kudium",
-      "version": 2,
-      "path": "hooks/listen-to-this-page/package.json",
-      "sha256": "354f739cc23f85f51d3566ac2d45d34751117dcec0c571e1d9e8094b58a8fe79"
+      "path": "hooks/listen-to-this-page/manifest.json",
+      "sha256": "69517fef27b4d2d8e879311a045d0c264cccf46c0f706af2617e2119a09cdb74"
     },
     {
       "slug": "url-query-editor",
-      "marketplaceId": "d69f8618-c23f-47a3-9f31-175ea5e4b1aa",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/url-query-editor/package.json",
-      "sha256": "8cc671495e39bf4897d084b48084acff90cbdd498deefd23363597e67844ee57"
+      "path": "hooks/url-query-editor/manifest.json",
+      "sha256": "a3d16b6d5eb477400503970653bcc51fae27eceba46efc4920e5ae0dc6193b5c"
     },
     {
       "slug": "form-tools",
-      "marketplaceId": "26a9db17-5db8-40de-be6a-9c6a356a2904",
-      "publisher": "kudium",
-      "version": 5,
-      "path": "hooks/form-tools/package.json",
-      "sha256": "5a5a53ffb789c2a84c94c05517a4138a124a4f9256a5cc9ba5853906ee4d9ee5"
+      "path": "hooks/form-tools/manifest.json",
+      "sha256": "b509bb43a3aeb08b5bd9043534bae7fead5f2307b74a197e0077f536f832025a"
     },
     {
       "slug": "comfortable-reading",
-      "marketplaceId": "a5bc25fa-650a-471e-8f16-4863dd00b32a",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/comfortable-reading/package.json",
-      "sha256": "c9b216fbcce2d676bd944528169b29f739bbe178c4b74b9b25940c99cd8e09e4"
+      "path": "hooks/comfortable-reading/manifest.json",
+      "sha256": "f3ed50a2b3927532eb257e7d113fa2e7b0f553f15a488d47ffbafe91ec3f96cb"
     },
     {
       "slug": "highlight-links",
-      "marketplaceId": "49d6f426-de03-4d0d-b92a-a52826e78d26",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/highlight-links/package.json",
-      "sha256": "53e1f11f7375c23e9707cd021d3f05444ecd519644fc5209bba727e389bb7cca"
+      "path": "hooks/highlight-links/manifest.json",
+      "sha256": "dfc33d35688a6984a043e4c0dafe64fb053a04b1de639bd48c203658a315c83c"
     },
     {
       "slug": "reduce-motion",
-      "marketplaceId": "835276fc-965b-4ea5-8693-710dad1c1958",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/reduce-motion/package.json",
-      "sha256": "23ef60afab9711279efd36d247b021c024787d8ce93f5dc48ffc67f7ebb13639"
+      "path": "hooks/reduce-motion/manifest.json",
+      "sha256": "76ea3c63b00c26e22031c84eb9f064cfc5d53549e1c3d20407450da3f3afe06a"
     },
     {
       "slug": "youtube-focus",
-      "marketplaceId": "ebae2914-f663-4291-8e2d-373360e2cf03",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/youtube-focus/package.json",
-      "sha256": "9aa58f8971d493e82c8f550a311f96c3771838f6e2e95fdd670db2b4ca865cf1"
+      "path": "hooks/youtube-focus/manifest.json",
+      "sha256": "abfb8794972969f43c275f03d3dec750a676cf27e687a8864509fb77f2ead37b"
     },
     {
       "slug": "save-quote-with-source",
-      "marketplaceId": "78ef8bc3-8ad1-491e-ad38-e03e1062ed4c",
-      "publisher": "kudium",
-      "version": 4,
-      "path": "hooks/save-quote-with-source/package.json",
-      "sha256": "76b8ceb2c65b8cc478e01bbf9811f0e769dfda439bf58f79dcd3d9a75a39820f"
+      "path": "hooks/save-quote-with-source/manifest.json",
+      "sha256": "579f1eb816e82de69d72343afeda3de44c2b41fa9c8a540832198ef700b07437"
     },
     {
       "slug": "shopping-shortlist",
-      "marketplaceId": "8cab7d96-d6b9-47fb-a0c1-dee72a1c413e",
-      "publisher": "kudium",
-      "version": 4,
-      "path": "hooks/shopping-shortlist/package.json",
-      "sha256": "052fa6e1d2dac2eb4155a68e93ab09f384ab917182ec854c3ae46ccd4c590465"
+      "path": "hooks/shopping-shortlist/manifest.json",
+      "sha256": "a3606714e418ee964796ba4010e12825dede04d5a9428d295b789aaf890ed9e4"
     },
     {
       "slug": "video-speed-controls",
-      "marketplaceId": "13b67c00-6d39-4e2f-ab17-e8e938049d25",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/video-speed-controls/package.json",
-      "sha256": "2920bbcc2a8892fcc4eb7ee94d6267801d4ec9fb46dd53ac34c4415eda1e5643"
+      "path": "hooks/video-speed-controls/manifest.json",
+      "sha256": "17c11a32c7c62d13d6301955aafdc5ea77a6e648a662f47a26aad9c0ab8f4695"
     },
     {
       "slug": "article-outline",
-      "marketplaceId": "5dc8c813-968f-40a0-af2f-70046d5093d6",
-      "publisher": "kudium",
-      "version": 3,
-      "path": "hooks/article-outline/package.json",
-      "sha256": "b50ce6c9a5b8266d18e7b9c51590d03db10993b4c49c8d6f68b35f2e5d3597bc"
+      "path": "hooks/article-outline/manifest.json",
+      "sha256": "5082bef3119bafd3b2512d3833366801540fcd30708afabf0ee8566669b625f9"
     },
     {
       "slug": "translate-selection",
-      "marketplaceId": "c677df49-31aa-4ff6-8349-ecd29600fa3d",
-      "publisher": "kudium",
-      "version": 4,
-      "path": "hooks/translate-selection/package.json",
-      "sha256": "d0527686f171d5b260a339da6d5cf4d53aa664677cda8c0b5a2f08c3435847ed"
+      "path": "hooks/translate-selection/manifest.json",
+      "sha256": "5cf41d1f9ee8e011dba3ad7104d0838fd5ec39a74abd71031f66c28b61cb5e13"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 1,
+  "version": 3,
+  "marketplaceId": "835276fc-965b-4ea5-8693-710dad1c1958",
+  "author": {
+    "name": "Kudium",
+    "username": "kudium",
+    "url": "https://browser.kudium.com/hooks?q=%40kudium"
+  },
+  "screenshots": [
+    "screenshots/1.webp",
+    "screenshots/2.webp"
+  ],
+  "hook": {
+    "name": "Reduce motion",
+    "path": "/*",
+    "sites": [],
+    "license": "MIT",
+    "testUrl": "https://example.com",
+    "lifecycle": {
+      "css": "*, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }",
+      "after": "",
+      "before": ""
+    },
+    "description": "Reduce decorative animations, transitions and smooth scrolling. Some animated controls may appear different. Disable to restore normal motion. Runs locally, with no network requests or page data collection.",
+    "applicability": "general",
+    "schemaVersion": 1,
+    "minimumBrowserVersion": "1.0.9"
+  }
+}
