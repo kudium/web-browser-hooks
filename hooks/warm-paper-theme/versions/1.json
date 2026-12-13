@@ -1,0 +1,16 @@
+{
+  "name": "Warm Paper Theme",
+  "path": "/*",
+  "sites": [],
+  "license": "MIT",
+  "testUrl": "https://browser.kudium.com",
+  "lifecycle": {
+    "css": "",
+    "after": "// Applies only validated appearance settings; no arbitrary browser CSS.\nif(!context.appearance?.set)throw new Error('This hook requires Kudium appearance support.');\nawait context.appearance.set({\"target\":\"frame\",\"background\":{\"color\":\"#382f2c\"}});\nawait context.appearance.set({\"target\":\"panels\",\"background\":{\"gradient\":{\"angle\":145,\"colors\":[\"#3a322e\",\"#2d2928\",\"#242426\"]}},\"borderColor\":\"#786451\",\"borderRadius\":12});",
+    "before": ""
+  },
+  "description": "A warm charcoal-and-cocoa frame with softly shaded paper-brown panels, gentle brass borders and tidy 12px corners. Designed for a comfortable dark workspace without pure-black patches. Browser-owned panels share the same coherent background; websites stay unchanged.\n\nEnable on one tab in your chosen group. Disable the hook or use Browser options → Reset hook appearance and decorations to restore your theme. Works alongside a game, widget or pet.\n\nRuns locally with no external libraries, tracking, network requests or account access. Requires the new sidebar decoration/appearance APIs (minimum browser 1.0.30). Widget state is retained while hidden, but is not durable storage and resets when the hook reloads. Timers and animation use the browser's paused-when-hidden scene scheduler.",
+  "applicability": "general",
+  "schemaVersion": 1,
+  "minimumBrowserVersion": "1.0.30"
+}

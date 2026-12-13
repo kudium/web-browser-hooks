@@ -1,0 +1,16 @@
+{
+  "name": "Aurora Workspace Theme",
+  "path": "/*",
+  "sites": [],
+  "license": "MIT",
+  "testUrl": "https://browser.kudium.com",
+  "lifecycle": {
+    "css": "",
+    "after": "// Applies only validated appearance settings; no arbitrary browser CSS.\nif(!context.appearance?.set)throw new Error('This hook requires Kudium appearance support.');\nawait context.appearance.set({\"target\":\"frame\",\"background\":{\"color\":\"#29253d\"}});\nawait context.appearance.set({\"target\":\"panels\",\"background\":{\"gradient\":{\"angle\":145,\"colors\":[\"#302a4a\",\"#25394a\",\"#1c4544\"]}},\"borderColor\":\"#665d83\",\"borderRadius\":16});",
+    "before": ""
+  },
+  "description": "A midnight-violet browser frame and a luminous indigo-to-teal panel gradient inspired by northern lights.\n\nEnable in your chosen group. Styles browser-owned frames and panels; websites keep their own design.\n\nLocal and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Reset hook appearance and decorations to restore the default.",
+  "applicability": "general",
+  "schemaVersion": 1,
+  "minimumBrowserVersion": "1.0.30"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Aurora Workspace Theme",
+  "path": "/*",
+  "sites": [],
+  "license": "MIT",
+  "testUrl": "https://browser.kudium.com",
+  "lifecycle": {
+    "css": "",
+    "after": "// Applies only validated appearance settings; no arbitrary browser CSS.\nif(!context.appearance?.set)throw new Error('This hook requires Kudium appearance support.');\nawait context.appearance.set({\"target\":\"frame\",\"background\":{\"color\":\"#29253d\"}});\nawait context.appearance.set({\"target\":\"panels\",\"background\":{\"gradient\":{\"angle\":145,\"colors\":[\"#302a4a\",\"#25394a\",\"#1c4544\"]}},\"borderColor\":\"#665d83\",\"borderRadius\":16});",
+    "before": ""
+  },
+  "description": "A midnight-violet browser frame and a luminous indigo-to-teal panel gradient inspired by northern lights. Subtle lavender borders define each panel without heavy outlines. Adds atmosphere to right, bottom and floating browser-owned panels while preserving their layout.\n\nEnable on one tab in your chosen group. Disable the hook or use Browser options → Reset hook appearance and decorations to restore your theme. Works alongside a game, widget or pet.\n\nRuns locally with no external libraries, tracking, network requests or account access. Requires the new sidebar decoration/appearance APIs (minimum browser 1.0.30). Widget state is retained while hidden, but is not durable storage and resets when the hook reloads. Timers and animation use the browser's paused-when-hidden scene scheduler.",
+  "applicability": "general",
+  "schemaVersion": 1,
+  "minimumBrowserVersion": "1.0.30"
+}

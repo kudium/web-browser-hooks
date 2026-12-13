@@ -1,0 +1,16 @@
+{
+  "name": "Orbital Observatory",
+  "path": "/*",
+  "sites": [],
+  "license": "MIT",
+  "testUrl": "https://browser.kudium.com",
+  "lifecycle": {
+    "css": "",
+    "after": "// Enable on one tab in the chosen group. No network or app DOM access.\nif(!context.decorations?.add)throw new Error('This hook requires Kudium sidebar decorations support.');\nawait context.decorations.add({\n  \"id\": \"orbital-observatory\",\n  \"target\": \"space\",\n  \"layer\": \"foreground\",\n  \"renderer\": \"canvas\",\n  \"size\": {\n    \"width\": 480,\n    \"height\": 960\n  },\n  \"surface\": {\n    \"type\": \"space\",\n    \"restoreOnHover\": true,\n    \"idleMs\": 6000\n  },\n  \"events\": [\n    \"resize\",\n    \"pointer\"\n  ],\n  \"script\": \"const canvas=scene.canvas,ctx=canvas.getContext('2d');let w=320,h=700;function viewport(){w=scene.viewport.width;h=scene.viewport.height;ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);}scene.on('resize',viewport);viewport();\\nconst stars=Array.from({length:75},()=>({x:Math.random(),y:Math.random(),a:.15+Math.random()*.65}));function frame(t){const time=t/1000,cx=w/2,cy=h*.45,scale=Math.min(w*.42,h*.27);ctx.fillStyle='#101323';ctx.fillRect(0,0,w,h);for(const s of stars){ctx.fillStyle='rgba(217,228,255,'+s.a+')';ctx.fillRect(s.x*w,s.y*h,1,1);}ctx.fillStyle='#8c9dbc';ctx.font='10px system-ui';ctx.textAlign='center';ctx.fillText('O R B I T A L   O B S E R V A T O R Y',cx,h*.11);const glow=ctx.createRadialGradient(cx,cy,0,cx,cy,38);glow.addColorStop(0,'#ffdc8b');glow.addColorStop(.3,'#ffb95c');glow.addColorStop(1,'#ffad4800');ctx.fillStyle=glow;ctx.fillRect(cx-38,cy-38,76,76);for(let i=0;i<4;i++){const radius=scale*(.32+i*.22),angle=time*(.13-i*.025)+i*1.5;ctx.strokeStyle='#9cb6dd25';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(cx,cy,radius,radius*.75,-.25,0,7);ctx.stroke();const x=cx+Math.cos(angle)*radius,y=cy+Math.sin(angle)*radius*.75,size=4+i*1.5;ctx.fillStyle=['#cba08b','#78c7ce','#dab987','#a4a7dc'][i];ctx.beginPath();ctx.arc(x,y,size,0,7);ctx.fill();if(i===2){ctx.strokeStyle='#dab98777';ctx.beginPath();ctx.ellipse(x,y,size*1.7,size*.45,-.3,0,7);ctx.stroke();}}ctx.fillStyle='#e7ecf7';ctx.font='26px system-ui';ctx.fillText(new Intl.DateTimeFormat(undefined,{weekday:'long'}).format(new Date()),cx,h*.78);ctx.fillStyle='#8c9dbc';ctx.font='12px system-ui';ctx.fillText(new Intl.DateTimeFormat(undefined,{month:'long',day:'numeric'}).format(new Date()),cx,h*.83);requestAnimationFrame(frame);}requestAnimationFrame(frame);\"\n});",
+    "before": ""
+  },
+  "description": "An animated miniature solar-system observatory.\n\nEnable in your chosen group. Use the sidebar header controls to return to tabs. Animated scenery restores tabs on hover.\n\nLocal and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Reset hook appearance and decorations to restore the default.",
+  "applicability": "general",
+  "schemaVersion": 1,
+  "minimumBrowserVersion": "1.0.30"
+}

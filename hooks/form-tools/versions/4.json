@@ -1,0 +1,44 @@
+{
+  "name": "Form tools",
+  "path": "/*",
+  "sites": [],
+  "actions": [
+    {
+      "id": "generate-password",
+      "name": "Generate password",
+      "source": "api.passwords.generateAndFill();",
+      "contexts": [
+        "password"
+      ]
+    },
+    {
+      "id": "save-form",
+      "name": "Save form to Personal Data",
+      "source": "api.personalData.saveForm();",
+      "contexts": [
+        "page",
+        "input",
+        "password"
+      ]
+    },
+    {
+      "id": "fill-personal-data",
+      "name": "Fill from Personal Data",
+      "source": "api.personalData.fill();",
+      "contexts": [
+        "input"
+      ]
+    }
+  ],
+  "license": "MIT",
+  "testUrl": "https://example.com",
+  "lifecycle": {
+    "css": "",
+    "after": "",
+    "before": ""
+  },
+  "description": "Optional form actions for Kudium Browser: generate and fill a password, save a form to Personal Data, or fill an input from Personal Data. Actions run only when selected from the context menu. Saved data stays in your browser unless you enable sync. Personal Data actions may require unlocking your vault.",
+  "applicability": "general",
+  "schemaVersion": 2,
+  "minimumBrowserVersion": "1.0.11"
+}

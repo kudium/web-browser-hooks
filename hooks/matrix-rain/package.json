@@ -1,0 +1,16 @@
+{
+  "name": "Matrix Rain",
+  "path": "/*",
+  "sites": [],
+  "license": "MIT",
+  "testUrl": "https://browser.kudium.com",
+  "lifecycle": {
+    "css": "",
+    "after": "// Enable on one tab in the chosen group. No network or app DOM access.\nif(!context.decorations?.add)throw new Error('This hook requires Kudium sidebar decorations support.');\nawait context.decorations.add({\n  \"id\": \"matrix-rain\",\n  \"target\": \"space\",\n  \"layer\": \"foreground\",\n  \"renderer\": \"canvas\",\n  \"size\": {\n    \"width\": 480,\n    \"height\": 960\n  },\n  \"surface\": {\n    \"type\": \"space\",\n    \"restoreOnHover\": true,\n    \"idleMs\": 6000\n  },\n  \"events\": [\n    \"resize\",\n    \"pointer\"\n  ],\n  \"script\": \"const canvas=scene.canvas,ctx=canvas.getContext('2d');let w=320,h=700;function viewport(){w=scene.viewport.width;h=scene.viewport.height;ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);}scene.on('resize',viewport);viewport();\\nconst glyphs='アイウエオカキクケコサシスセソ0123456789';let drops=[],last=0;function reset(){drops=Array.from({length:Math.min(64,Math.ceil(w/16))},()=>Math.random()*(h+240));}scene.on('resize',reset);reset();function frame(t){if(t-last>65){last=t;ctx.fillStyle='#03110b';ctx.fillRect(0,0,w,h);ctx.font='14px monospace';drops.forEach((y,i)=>{for(let k=19;k>=0;k--){const py=y-k*16;if(py<0||py>h)continue;ctx.fillStyle=k===0?'#dbffe9':'rgba(56,229,130,'+(1-k/21)*.8+')';ctx.fillText(glyphs[Math.floor(Math.random()*glyphs.length)],i*16,py);}drops[i]=y>h+320?-16:y+9;});const shade=ctx.createLinearGradient(0,0,w,0);shade.addColorStop(0,'#00000044');shade.addColorStop(.5,'#00000000');shade.addColorStop(1,'#00000044');ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);}requestAnimationFrame(frame);}requestAnimationFrame(frame);\"\n});",
+    "before": ""
+  },
+  "description": "A full-space digital-rain screensaver with emerald glyph trails, glowing leaders and a slow breathing vignette.\n\nEnable in your chosen group. Use the sidebar header controls to return to tabs. Animated scenery restores tabs on hover.\n\nLocal and sandboxed. Requires Kudium 1.0.30 or later. Disable the hook or use Reset hook appearance and decorations to restore the default.",
+  "applicability": "general",
+  "schemaVersion": 1,
+  "minimumBrowserVersion": "1.0.30"
+}

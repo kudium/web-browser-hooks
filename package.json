@@ -1,0 +1,7 @@
+{
+  "name": "@kudium/web-browser-hooks",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node scripts/validate.mjs", "catalog": "node scripts/validate.mjs --update" },
+  "engines": { "node": ">=22" }
+}
